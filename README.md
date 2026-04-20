@@ -13,6 +13,5 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Mo-Khaled&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Mo-Khaled&icon=0&color=0)](https://visitcount.itsvg.in)
+![](https://komarev.com/ghpvc/?username=Mo-Khaled&label=Profile%20Views&color=0e75b6&style=flat)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
